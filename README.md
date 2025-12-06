@@ -1,4 +1,4 @@
-# Buscador de Patrones Gramaticales (Text UAO)
+# Buscador de Patrones Gramaticales
 
 Este script (`UAO.py`) es una herramienta sencilla para el análisis lingüístico de textos. Permite buscar ocurrencias de construcciones gramaticales específicas dentro de archivos de texto (`.txt`) o carpetas completas.
 
@@ -14,7 +14,7 @@ El script analiza archivos de texto palabra por palabra para encontrar patrones 
 ## 📂 Estructura
 
 - `UAO.py`: Script principal en Python.
-- `textos/`: Carpeta que contiene textos de ejemplo (ej. `Loreto_Abat_Oliba.txt`) para realizar pruebas.
+- `textos/`: Carpeta que contiene textos de ejemplo para realizar pruebas.
 
 ## 🚀 Uso
 
